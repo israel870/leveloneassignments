@@ -1,0 +1,86 @@
+.parent{
+    display: flex;
+}
+.left-parent{
+    display: flex;
+    flex-direction: column;
+/* justify-content: center;
+align-items: center; */
+}
+.left{
+    background-color: white;
+    width: 500px;
+    height: 500px;
+    padding-left: 30px;
+    margin: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border-bottom: 1px solid #eaeaec;
+    
+    
+}
+.canva-gradient{
+    background:linear-gradient(to right, #17bcbb,#7037c6);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.left-button{
+    border: 1px solid #dcdcdd;
+    width: 350px;
+    height: 65px;
+    background-color: white;
+    border-radius: 8px;
+   display: flex;
+   align-items: center;
+   gap: 10px ;
+  
+ 
+}
+.extra-item{
+     border: 1px solid #dcdcdd;
+    width: 350px;
+    height: 65px;
+    background-color: white;
+    border-radius: 8px;
+   display: flex;
+   align-items: center;
+   gap: 10px ;
+}
+.btn-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+#line{
+    background-color: #eaeaec;
+    width: 100%;
+}
+#get-started{
+    background-color:#f2f3f5 ;
+    border:1px solid #f3f3f5 ;
+    color: #abafb2;
+    width: 350px;
+    height: 65px;
+    border-radius: 10px;
+}
+
+
+.right{
+    background:radial-gradient(at top left, #fe7925,#ffcb04) ;
+    width: 850px;
+    height: 1000px;
+    display: flex;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    gap: 10px;
+
+}
+.right img{
+    width: 270px;
+    border-radius: 12px;
+    margin: 5px 0 5px 0;
+}

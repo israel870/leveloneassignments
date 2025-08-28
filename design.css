@@ -1,0 +1,55 @@
+body{
+    background: radial-gradient(circle at top left, #cfe6ec 10%, #dec9f3);
+}
+.parent-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.upper-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.design-gradient{
+ 
+    background: radial-gradient( circle at bottom left, #6ca2ce, #240136 50%);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 2.5s linear infinite;
+}
+    /* @keyframes animate-gradient{
+        to{
+            background-position: 200%;
+        }
+    } */
+    .upper-section p{
+        color: #54076b;
+    }
+.btn{
+    height: 40px;
+    width: 130px;
+    padding: 10px 5px;
+    border-radius: 8px;
+    background-color:#8B3DFF ;
+    color: white;
+    border: none;
+}
+.lower-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+.lower-section img{
+    width:180px;
+    height: 250px;
+    border-radius: 10px;
+    background-size: cover;
+}
