@@ -1,0 +1,270 @@
+body {
+    /* width: 100%; */
+    /* overflow-x: hidden; */
+    background: url(/images/pinterestbg.jpg);
+    background-color: rgb(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    width: 100%;
+    height: 13vh;
+    background-color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+.nav-left {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+
+.explore {
+    padding: 15px 8px;
+    border-radius: 999px;
+    width: 70px;
+    text-align: center;
+}
+
+.explore:hover {
+    background-color: #E5E5E0;
+
+}
+
+.nav-right {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #2C4BE2;
+    font-size: 18px;
+    margin-right: 24px;
+}
+
+.nav-right a:hover {
+    text-decoration: underline;
+}
+
+.login {
+    color: white;
+    background-color: #E60023;
+    width: 70px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    font-size: 18px;
+}
+
+.login:hover {
+    background-color: #CC001F;
+}
+
+.signup {
+    color: #000000;
+    background-color: #E5E5E0;
+    width: 90px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    font-size: 18px;
+    margin-right: 10px  ;
+}
+
+.signup:hover {
+    background-color: #DADAD3;
+}
+
+.section-parent {
+    display: flex;
+    gap: 260px;
+}
+
+.left {
+    font-size: 60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight:  bold;
+    color: white;
+    margin-top: 250px;
+    margin-left: 100px;
+
+}
+
+.right {
+    background-color: #ffffff;
+    width: 480px;
+    height: 650px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.recover {
+    border-radius: 15px;
+    background-color: #EBEEFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 380px;
+    height: 80px;
+    padding: 10px;
+    gap: 7px;
+    font-size: 17px;
+    cursor: pointer;
+
+}
+
+.recover a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+.logo {
+    margin-top: 20px;
+}
+
+.right-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* border: 1px solid red; */
+
+
+}
+
+.right-bottom input {
+    width: 250px;
+    height: 45px;
+    border-radius: 14px;
+    border: .5px solid grey;
+    padding-left: 10px;
+}
+
+.right-bottom input:focus {
+    border: .5px solid #2E4CE2;
+    outline: .5px solid #2E4CE2;
+}
+
+.right-bottom input::placeholder {
+    font-size: 15px;
+    color: #B8B8B8;
+}
+
+.pinterest-logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.right-bottom a {
+    text-decoration: none;
+    color: #2E4CE2;
+
+}
+
+.email {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-self: center;
+}
+.email a:hover{
+    text-decoration: underline;
+}
+.login-stuff{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 10px;
+}
+.btn {
+    width: 270px;
+    height: 35px;
+    background-color: #E60023;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    align-self: center;
+}
+.btn:hover{
+    background-color: #CC001F;
+}
+
+.circle {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    color: white;
+    background-color: #01579B;
+    text-align: center;
+}
+
+.google {
+    border: .5px solid #DADCE2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+     width: 270px;
+    height: 35px;
+    padding: 5px;
+    cursor: pointer;
+    align-self: center;
+}
+.google:hover{
+    background-color: #F0F5FE;
+}
+
+.google img {
+    margin-left: 30px;
+}
+.qr-code{
+        border: .5px solid #DADCE2;
+    display: flex;
+    padding:10px;
+    align-items: center;
+    gap: 60px;
+    border-radius: 5px;
+    width: 260px;
+    height: 25px;
+cursor: pointer;
+align-self: center;
+}
+.terms {
+ color: grey;
+}
+.terms a{
+    color: grey;
+    text-decoration: underline;
+    text-decoration-color: grey;
+}

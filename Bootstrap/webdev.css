@@ -1,0 +1,31 @@
+.sect2{
+    background-color: #F6F5F8;
+    height: 50vh;
+}
+.but2:hover{
+    border: none;
+}
+.but1{
+    color: #0D6EFD;
+}
+.but1:hover{
+    background-color: #0D6EFD;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+}
+a:hover{
+    text-decoration: underline;
+}
+.building{
+  font-size: 60px; 
+   
+}
+.but2:hover{
+    background-color: #F5F6F7;
+    border-radius: 50px;
+}
+.dropdown1:hover .dropdown-menu1{
+    display: flex;
+}

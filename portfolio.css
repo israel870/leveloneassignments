@@ -1,0 +1,356 @@
+body {
+    background-color: #000000;
+    /* color: #56A089; */
+    /* background: radial-gradient(at top left,#000313,#00041a); */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #56A089;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+    /* background-color: #000105; */
+    /* border: 1px solid white; */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-right {
+    display: flex;
+    gap: 20px;
+    padding-right: 50px;
+    align-items: center;
+}
+
+nav a {
+    /* background: linear-gradient(45deg, #28678E, #428D84 50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none; */
+    font-size: 30px;
+    background-color: #56A089;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: pointer;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    text-decoration-color: #56A089;
+    /* background: linear-gradient(45deg, #428D84 30%, #2B678E); */
+    /* background-color: #8245FF; */
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 150px;
+    width: 100%;
+    height: 600px;
+}
+
+.frame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(at top left, #BAFFFF, #8245FF);
+    position: relative;
+    z-index: -1;
+}
+
+.frame img {
+    position: absolute;
+    left: 170px;
+    bottom: -25px;
+    background-color: #000000;
+    z-index: -1;
+}
+
+.inFrame {
+    background-color: black;
+    width: 198px;
+    height: 198px;
+    z-index: -1;
+}
+
+.intro {
+    color: #56A089;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+#hi {
+    font-size: 60px;
+}
+
+.about {
+    width: 100%;
+    height: 690px;
+    margin-top: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 180px;
+
+}
+
+.about-head {
+    font-size: 90px;
+    font-weight: 900;
+    font-family: "Nunito", sans-serif;
+    letter-spacing: 0.2px;
+}
+
+.about-cont {
+    display: flex;
+    gap: 200px;
+}
+
+.about-left {
+    width: 300px;
+    height: 300px;
+
+}
+
+.about-right {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+
+}
+
+.skills {
+    width: 100%;
+    height: 700px;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skills-head {
+    font-size: 90px;
+    font-weight: 900;
+    font-family: "Nunito", sans-serif;
+}
+
+.skills-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+
+
+.skills-cont div {
+    background: radial-gradient(at bottom left, #00FFFF, #000000);
+    width: 300px;
+    height: 100px;
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    font-size: 40px;
+    font-family: "Nunito", sans-serif;
+    z-index: -1;
+    cursor: pointer;
+    text-align: center;
+    animation: bulge 3s infinite;
+
+
+
+}
+
+/* .skillCard {} */
+
+/* .skillCard:hover {
+   
+} */
+
+
+
+@keyframes bulge {
+    0% {}
+
+    50% {
+
+        scale: 1.2;
+        border-radius: 30px;
+
+    }
+
+    100% {
+        scale: 1;
+    }
+}
+
+
+/* .skills-cont div:nth-child(3) {
+    gap: 30px;
+} */
+
+.experience {
+    width: 100%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 350px;
+}
+
+.exp-head {
+    font-size: 90px;
+    font-weight: 900;
+    font-family: "Nunito", sans-serif;
+}
+
+.exp-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    z-index: -1;
+
+}
+
+.exp-cont div {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    animation: scrolling 1s ease-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+    font-size: 30px;
+}
+
+@keyframes scrolling {
+    0% {
+        /* opacity: 0; */
+        transform: translateY(200px) translateX(-300px);
+
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) translateX(0);
+
+    }
+}
+
+/* .exp-cont span {
+    width: 20%;
+} */
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 600px;
+    margin-top: 150px;
+    text-align: center
+}
+
+.contact-head {
+    font-size: 90px;
+    font-weight: 900;
+    font-family: "Nunito", sans-serif;
+}
+
+.contact-cont a {
+    text-decoration: none;
+}
+
+#connect {
+    font-size: 50px;
+
+}
+
+.link-cont {
+    margin-top: 100px;
+    justify-self: center;
+    display: grid;
+    gap: 10px;
+    width: 410px;
+    height: 120px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.instagram {
+    /* background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); */
+    background-color: #e1306c;
+
+}
+
+.linked-in {
+    /* background: linear-gradient(45deg, #0077b5, #005983); */
+    background-color: #0077b5;
+}
+
+.email {
+    /* background: linear-gradient(45deg, #ea4335,#d93025); */
+    background-color: #ac2a1f;
+}
+
+.telegram {
+    /* background: linear-gradient(45deg, #37aee2, #1e96c8); */
+    background-color: #0088cc;
+}
+
+.social {
+    color: #000000;
+    font-size: 20px;
+    width: 200px;
+    font-weight: 600;
+    height: 50px;
+    /* background-color: #0c2c2c; */
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social:hover {
+    /* background-color: #427f7f; */
+    background: radial-gradient(at bottom left, #7ba4ff, #625e90);
+
+}
+
+.phone {
+    /* background: linear-gradient(45deg, #34c759, #28a745); */
+    background-color: #34c759;
+    justify-self: center;
+    margin-top: 40px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    width: 420px;
+    align-items: center;
+    
+}

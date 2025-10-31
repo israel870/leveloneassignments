@@ -1,0 +1,398 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    /* overflow-x: hidden; */
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    width: auto;
+    height: 12vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vh 2vw;
+    box-sizing: border-box;
+    z-index: 10000;
+}
+
+.responsive {
+    display: none;
+}
+
+.navLeft {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+    /* margin-left: 3vw; */
+}
+
+.navLeft span {
+    display: flex;
+    align-items: center;
+    color: grey;
+}
+
+.navRight button:first-child {
+    border: none;
+    color: #0066F5;
+    background-color: white;
+    padding: 10px 8px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.navRight button:last-child {
+    border: none;
+    background-color: #0066F5;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 8px;
+    font-weight: bold;
+    width: 160px;
+    height: 50px;
+    box-sizing: border-box;
+    font-size: 18px;
+}
+
+.menu {
+    display: none;
+}
+
+.first-section {
+    background-color: #D0D0D0;
+    width: auto;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.sect1-left {
+    width: 40vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* line-height: 80px; */
+    padding: 0;
+
+}
+
+.invest {
+    color: #0A2354;
+    font-size: 35px;
+}
+
+.work {
+    font-size: 70px;
+    font-weight: bold;
+    color: #0A2354;
+
+}
+.emailandButton{
+    display: flex;
+    align-items: center;
+}
+
+#email {
+    border: none;
+    height: 7vh;
+    width: 20vw;
+    box-sizing: border-box;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.btn {
+    width: 10vw;
+    height: 7vh;
+    border-radius: 8px;
+    border: none;
+    background-color: #0165F5;
+    color: white;
+    font-size: 16px;
+}
+
+
+
+
+
+.sect1-right {
+    height: 100vh;
+    width: 60vw;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+
+    background-image: url(/video/hero-video-new-c5-unscreen.gif);
+    background-size: cover;
+    background-position: center;
+}
+
+.second-section {
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sect2-left {
+    width: 40vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* line-height: 80px; */
+    padding-left: 30px;
+    animation: shift .5s ease forwards;
+}
+
+.header {
+    font-size: 70px;
+    font-weight: bold;
+    color: #0A2354;
+}
+
+.little {
+    font-weight: 100;
+    visibility: hidden;
+    animation: goUp .5s ease .5s forwards;
+}
+
+.step {
+    color: #0A2354;
+    font-size: 25px;
+}
+
+.but {
+    border: none;
+    width: 200px;
+    height: 50px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: #0066F5;
+    color: white;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.sect2-right {
+    padding: 0;
+    margin: 0;
+}
+
+.text {
+    position: absolute;
+    z-index: 4;
+
+}
+
+.text-parent {
+    display: flex;
+    /* align-items: flex-start; */
+    height: 150px;
+    width: 350px;
+    gap: 10px;
+
+
+}
+
+.number3 {
+    margin-top: 150px;
+    margin-left: 240px;
+    visibility: hidden;
+    animation: appear .5s ease 1s forwards;
+}
+
+.number2 {
+    margin-top: 50px;
+    margin-left: 50px;
+    visibility: hidden;
+    animation: appear .5s ease .5s forwards;
+}
+
+.number1 {
+    margin-top: 40px;
+    margin-left: -150px;
+    visibility: hidden;
+    animation: appear .5s ease forwards;
+}
+
+.text-box {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid grey;
+    padding: 15px;
+    box-sizing: border-box;
+    height: 20vh;
+    width: 30vw;
+    box-shadow: 10px 10px 40px black;
+}
+
+.text-box span {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.text-box p {
+    color: grey;
+}
+
+.circle {
+    width: 100px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 0;
+box-sizing: border-box; */
+}
+
+.right-image {
+    position: relative;
+    width: 700px;
+    height: 1000px;
+    background: url(/images/WhatsApp_Image_2025-09-17_at_08.22.59_4f0cfccd-removebg-preview.png);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    visibility: hidden;
+    animation: grow 1s ease forwards;
+
+}
+
+@keyframes shift {
+    from {
+        transform: translateX(100px);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes grow {
+    from {
+        transform: translateY(200px);
+
+    }
+
+    to {
+        transform: translateY(0);
+        visibility: visible;
+    }
+
+}
+
+@keyframes appear {
+    from {}
+
+    to {
+        visibility: visible;
+    }
+}
+
+@keyframes goUp {
+    from {
+        transform: translateY(50px);
+    }
+
+    to {
+        transform: translateY(0);
+        visibility: visible;
+    }
+}
+
+@media (max-width:900px) {
+
+    .sect1-right,
+    .navLeft,
+    .navRight {
+        display: none;
+    }
+
+    .second-section {
+        flex-direction: column;
+        align-items: center;
+       
+        text-align: center;
+
+    }
+
+    .first-section {
+        flex-direction: column;
+        align-items: center;
+        font-size: 10px !important;
+        text-align: center;
+        
+
+    }
+
+    .responsive,
+    .menu {
+        display: block;
+    }
+
+    .right-image {
+        width: 400px;
+        height: 500px;
+    }
+    /* .work{
+        font-size: 35px !important;
+    }
+    .invest{
+        font-size: 20px !important;
+    } */
+    .text-parent{
+    width: 20vw;
+    height: 20vh;
+    }
+    .btn{
+        font-size: small;
+        width: 30vw;
+    }
+ #email{
+width: 30vw;
+ }
+}
+
+@media (max-width:600px) {
+    /* .sect2-left{
+        width: 90vw;
+        text-align: center;
+        padding: 0;
+    }
+    .header{
+        font-size: 50px !important;
+    }
+    .text-box{
+        width: 300px !important;
+        height: auto !important;
+    }
+    .text-parent{
+        flex-direction: column;
+        align-items: center;
+        height: auto !important;
+        width: auto !important;
+    }
+    .number1, .number2, .number3{
+        margin: 0 !important;
+    }
+    .right-image{
+        width: 90vw !important;
+        height: auto !important;
+    } */
+}

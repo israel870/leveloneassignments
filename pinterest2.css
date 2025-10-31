@@ -1,0 +1,337 @@
+body {
+    margin: 0;
+    padding: 0;
+    /* overflow-y:hidden ; */
+}
+
+nav {
+    width: 100%;
+    height: 13vh;
+    background-color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 10px;
+    z-index: 1000;
+}
+.navLeft{
+    display: flex;
+    align-items: center;
+    display: none;
+}
+.nav-left {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+
+.explore {
+    padding: 15px 8px;
+    border-radius: 999px;
+    width: 70px;
+    text-align: center;
+}
+
+.explore:hover {
+    background-color: #E5E5E0;
+
+}
+
+.nav-right {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #2C4BE2;
+    font-size: 18px;
+    margin-right: 24px;
+}
+
+.nav-right a:hover {
+    text-decoration: underline;
+}
+.menu{
+    display: none;
+}
+
+.login {
+    color: white;
+    background-color: #E60023;
+    width: 70px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    font-size: 18px;
+}
+
+.login:hover {
+    background-color: #CC001F;
+}
+
+.signup {
+    color: #000000;
+    background-color: #E5E5E0;
+    width: 90px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.signup:hover {
+    background-color: #DADAD3;
+}
+
+.sect-container {
+    display: flex;
+}
+
+.sect-container section {
+    width: 50%;
+}
+
+.left {
+    background: url(/images/shop-de8ddf10.png);
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    padding: 30px;
+}
+
+.lip-shade {
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    font-size: 20px;
+    background: url(/images/creator-pin-img.png);
+    background-size: contain;
+    width: 250px;
+    height: 400px;
+    border-radius: 12px;
+    /* background-repeat: no-repeat; */
+    text-align: center;
+    /* position: relative; */
+
+
+}
+
+.lip-shade span {
+    font-size: 25px;
+}
+
+.lip-shade div {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    /* background-color: red; */
+    background: url(/images/creator-avatar-262dfeba.png);
+    position: absolute;
+    margin-top: 330px;
+    margin-left: -35px;
+    background-size: contain;
+    /* border: 2px solid white; */
+}
+
+#scout {
+    margin-top: 5px;
+    margin-left: 180px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.right {
+    background-color: #FFE2EC;
+    color: #C82C00;
+    /* font-size: 50px; */
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    /* gap: 10px; */
+}
+
+.right h1 {
+    font-size: 65px;
+    font-weight: 600;
+}
+
+.right span {
+    font-size: 25px;
+    margin-top: -40px;
+}
+
+.btn {
+    width: 85px;
+    height: 45px;
+    border-radius: 18px;
+    border: none;
+    background-color: #E80022;
+    color: #FFEDEF;
+    align-self: center;
+    margin-top: 30px;
+}
+.second-section{
+    background-color: #DAFFF6;
+    width: 100%;
+    height: 700px;
+    display: flex;
+}
+.left2{
+    width: 40%;
+    color: #006B6C;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  padding: 0 80px;
+    gap: 20px;
+}
+.left2 span:first-child{
+    font-size: 60px;
+    font-weight: 600;
+
+}
+.left2 span:nth-child(2){
+    font-size: 30px;
+   
+}
+.but{
+background-color: #E60023;
+color: white;
+border: none;
+width: 80px;
+height: 40px;
+border-radius: 12px;
+
+}
+.but:hover{
+    background-color: #CC001F;
+}
+.right2{
+display: flex;  
+gap: 50px;  
+}
+.col1{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.future-home{
+    background: url(/images/future-home-vibes-adb19e98.png);
+    width: 400px;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.future-home span{
+    color: white;
+    font-size: 60px;
+    /* margin-top: 20px; */
+    margin-left: -45px;
+    /* align-self: center; */
+}
+.future-home div{
+    margin-bottom: -140px;
+}
+.serve{
+    background: url(/images/serve-my-drinks.png);
+    width: 200px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    /* margin-top: 100px; */
+    margin-left: 180px;
+    border-radius: 40px;
+  
+}
+.serve div{
+    margin:100px 40px 20px 30px; 
+    color: white;
+    font-size: 30px;
+    font-weight: 550;
+
+}
+.col2{
+display: flex;
+flex-direction: column;
+gap: 50px;
+
+}
+.bedroom{
+    background: url(/images/scandinavian-bedroom.png);
+    background-position: center;
+    background-size: cover;
+    width: 190px;
+    height: 200px;
+    border-radius: 40px;
+    color: white;
+    font-size: 30px; 
+    padding-top: 100px;
+    padding-left: 10px;
+    font-weight: 600;
+}
+
+.dreams{
+    background: url(/images/deck-of-dreams.png);
+      background-position: center;
+    background-size: cover;
+    width: 140px;
+    height: 110px;
+    border-radius: 30px;
+    color: white;
+    font-size: 20px;
+    padding-top: 90px;
+    padding-left: 10px;
+    font-weight: 600;
+}
+.bathroom{
+    background: url(/images/bathroom-upgrade-02599fd4.png);
+      background-position: center;
+    background-size: cover;
+    width: 170px;
+    height:210px;
+    margin-right: 20px;
+    border-radius: 30px;
+    color: white;
+    font-size: 30px;
+    padding-top: 90px;
+    padding-left: 10px;
+    font-weight: 600;
+}
+
+@media (max-width:980px) {
+    .nav-left, .nav-right{
+        display: none;
+    }
+    .navLeft{
+        display: flex;
+    }
+    .menu{
+        display: block;
+    }
+}
